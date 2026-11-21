@@ -49,6 +49,7 @@ background tasks, and more), see [server/docs](server/docs).
 - Access to the services you want HomeGate to manage (e.g. a Jellyfin and/or Immich
   instance + API key)
 
+
 ## Getting started
 
 1. **Install dependencies** (from the repo root):
